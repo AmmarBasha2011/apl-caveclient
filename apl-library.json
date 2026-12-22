@@ -1,0 +1,20 @@
+{
+  "name": "caveclient",
+  "package": "caveclient",
+  "version": "1.0.0",
+  "title": "مكتبة caveclient للغة APL",
+  "description": "مكتبة caveclient للغة APL. كلمات عربية للغة APL تلف حزمة caveclient.",
+  "entry": "caveclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "caveclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "caveclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-caveclient"
+}
