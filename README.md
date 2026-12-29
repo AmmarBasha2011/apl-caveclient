@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة caveclient للغة APL
 
 مكتبة caveclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `caveclient`.
